@@ -32,6 +32,7 @@ Full stack system for Pharmacy to manage customers orders and also their invento
 ---
 
 # Currently Learning
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 - System design and scalable backend systems
 
 ---
