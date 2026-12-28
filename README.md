@@ -15,15 +15,13 @@ I focus on building real systems and shipping products to users.
 ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
+## Personal Portfolio
+
+Visit my [personal portfolio website](https://batmandon.github.io/) to learn more about my work.
+
+Interested in working together? Feel free to reach out at [taukeermath@gmail.com](mailto:taukeermath@gmail.com).
+
 ## Projects
-
-### Medical AI Report Analyzer
-
-AI system that analyzes medical reports and generates useful summaries.
-
-### FastAPI Authentication System
-
-Secure backend authentication system with login, registration, and protected routes.
 
 ### Pharmacy Management Software
 
@@ -37,11 +35,13 @@ Expense tracker web app built with React, Vite, and Tailwind CSS.
 
 [Live Demo](https://expense-tracker-one-snowy-25.vercel.app/)
 
-## Personal Portfolio
+### Medical AI Report Analyzer
 
-Visit my [personal portfolio website](https://batmandon.github.io/) to learn more about my work.
+AI system that analyzes medical reports and generates useful summaries.
 
-Interested in working together? Feel free to reach out at [taukeermath@gmail.com](mailto:taukeermath@gmail.com).
+### FastAPI Authentication System
+
+Secure backend authentication system with login, registration, and protected routes.
 
 ---
 
